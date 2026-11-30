@@ -494,3 +494,21 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Revisão de conversão (30/11/2026): prova no hero, click triggers, antífonas enxutas */
+.hero-audio { margin-top: 32px; max-width: 520px; }
+.hero-audio .rotulo { margin-bottom: 10px; }
+.hero-audio audio { width: 100%; color-scheme: dark; }
+.gatilho { margin-top: 12px; font-size: .9rem; color: rgba(255, 252, 230, .78); }
+.gatilho-claro { color: rgba(255, 252, 230, .86); }
+.gatilho-escuro { color: var(--cinza); text-align: center; }
+.hoje-oferta { margin-top: 28px; }
+.cartao-video-largo { margin-top: 40px; max-width: 920px; }
+#amostra .hero-acoes { margin-top: 36px; }
+.antifona details { margin-top: 10px; }
+.antifona summary { cursor: pointer; color: var(--amarelo); font-size: .9rem; list-style: none; }
+.antifona summary::-webkit-details-marker { display: none; }
+.antifona summary::after { content: " +"; }
+.antifona details[open] summary::after { content: " −"; }
+.antifona details p { margin-top: 10px; color: rgba(255, 252, 230, .82); font-size: .98rem; }
+.nota-cit { display: inline; font-size: .85em; opacity: .7; }

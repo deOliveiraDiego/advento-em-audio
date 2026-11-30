@@ -58,18 +58,20 @@
   });
 
   // "Hoje é o dia N de 27" (29/11/2026 a 25/12/2026)
-  var hoje = document.getElementById("hoje");
-  if (hoje) {
+  var hojes = document.querySelectorAll(".hoje");
+  hojes.forEach(function (hoje) {
     var agora = new Date();
     var inicio = new Date(2026, 10, 29);
     var dataHoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
     var dia = Math.round((dataHoje - inicio) / 86400000) + 1;
     if (dia >= 1 && dia <= 27) {
-      hoje.textContent = dia === 27 ? "Hoje é o dia de Natal, dia 27 de 27" : "Hoje é o dia " + dia + " de 27";
+      var resto = 27 - dia;
+      hoje.textContent = dia === 27 ? "Hoje é o dia de Natal, dia 27 de 27"
+        : "Hoje é o dia " + dia + " de 27" + (hoje.classList.contains("hoje-oferta") ? " · faltam " + resto + (resto === 1 ? " dia" : " dias") + " para o Natal" : "");
       hoje.hidden = false;
     } else if (dia < 1) {
       hoje.textContent = "O Advento começa no domingo, 29 de novembro";
       hoje.hidden = false;
     }
-  }
+  });
 })();
